@@ -1,0 +1,13 @@
+@model IReadOnlyList<EdicionOpcionViewModel>
+
+<h2 id="titulo-ediciones" class="h6 text-uppercase fw-semibold text-body-secondary mb-3">Ediciones</h2>
+<nav aria-labelledby="titulo-ediciones" class="list-group">
+    @foreach (var edicion in Model)
+    {
+        <a class="list-group-item list-group-item-action"
+           asp-area=""
+           asp-controller="ResultadoEncuentro"
+           asp-action="Edicion"
+           asp-route-id="@edicion.Id">@edicion.Nombre @edicion.Anio</a>
+    }
+</nav>
