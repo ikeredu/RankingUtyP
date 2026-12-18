@@ -4,10 +4,15 @@
 
 ## 1. El servidor construye el lateral
 
-1. [`Data/EdicionesDemo.cs`](../demo/RankingUTyP/RankingUTyP/Data/EdicionesDemo.cs) contiene las cinco ediciones de prueba. Cada elemento es un [`EdicionOpcionViewModel`](../demo/RankingUTyP/RankingUTyP/Models/EdicionOpcionViewModel.cs) con `Id`, `Nombre` y `Anio`.
+1. [`Data/EdicionesDemo.cs`](../demo/puntos%20de%20partida/01-rankingutyp-navegacion-mvc.zip) contiene las cinco ediciones de prueba. Cada elemento es un [`EdicionOpcionViewModel`](../demo/RankingUTyP/RankingUTyP/Models/EdicionOpcionViewModel.cs) con `Id`, `Nombre` y `Anio`.
 2. [`_Layout.cshtml`](../demo/RankingUTyP/RankingUTyP/Views/Shared/_Layout.cshtml) reserva el espacio del lateral e invoca el componente con `@await Component.InvokeAsync("NavegacionEncuentro")`.
 3. [`NavegacionEncuentroViewComponent.cs`](../demo/RankingUTyP/RankingUTyP/ViewComponents/NavegacionEncuentroViewComponent.cs) entrega la lista a su propia vista con `return View(EdicionesDemo.Disponibles);`. No necesita un controlador aparte ni genera otra solicitud HTTP.
 4. [`Default.cshtml`](../demo/RankingUTyP/RankingUTyP/Views/Shared/Components/NavegacionEncuentro/Default.cshtml) declara `@model IReadOnlyList<EdicionOpcionViewModel>` y recorre `Model` para generar un enlace por edición.
+
+### Dónde hacer cambios en el lateral
+
+- **Ancho, fondo, borde o ubicación del panel:** editar el `<aside>` de [`_Layout.cshtml`](../demo/RankingUTyP/RankingUTyP/Views/Shared/_Layout.cshtml). El layout define el contenedor exterior.
+- **Título, marcado o apariencia de los enlaces:** editar [`Default.cshtml`](../demo/RankingUTyP/RankingUTyP/Views/Shared/Components/NavegacionEncuentro/Default.cshtml). Esta vista genera el HTML que va dentro del panel.
 
 ## 2. Los atributos `asp-*` construyen el enlace
 

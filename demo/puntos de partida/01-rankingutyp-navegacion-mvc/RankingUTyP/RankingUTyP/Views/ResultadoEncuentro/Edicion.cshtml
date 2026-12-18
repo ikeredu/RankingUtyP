@@ -1,0 +1,10 @@
+@model EdicionOpcionViewModel
+
+@{
+    ViewData["Title"] = $"{Model.Nombre} {Model.Anio}";
+}
+
+<section lang="es">
+    <h1>@ViewData["Title"]</h1>
+    <p class="text-body-secondary">Aquí se mostrarán las disciplinas y los resultados de esta edición.</p>
+</section>
