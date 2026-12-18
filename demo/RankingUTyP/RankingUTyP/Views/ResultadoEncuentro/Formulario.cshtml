@@ -1,0 +1,44 @@
+@model ResultadoFormularioViewModel
+
+@{
+    var esEdicion = Model.ResultadoId.HasValue;
+    var accion = esEdicion ? "Editar" : "Registrar";
+    ViewData["Title"] = esEdicion ? "Editar resultado" : "Registrar resultado";
+}
+
+<section lang="es">
+    <h1>@ViewData["Title"]</h1>
+    <p class="text-body-secondary">@Model.Edicion.Nombre @Model.Edicion.Anio</p>
+
+    <form asp-action="@accion" asp-route-id="@(Model.ResultadoId ?? Model.Edicion.Id)" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="mb-3">
+            <label asp-for="DisciplinaId" class="form-label"></label>
+            <select asp-for="DisciplinaId" asp-items="Model.Disciplinas" class="form-select">
+                <option value="">Seleccione una disciplina</option>
+            </select>
+            <span asp-validation-for="DisciplinaId" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="UniversidadId" class="form-label"></label>
+            <select asp-for="UniversidadId" asp-items="Model.Universidades" class="form-select">
+                <option value="">Seleccione una universidad</option>
+            </select>
+            <span asp-validation-for="UniversidadId" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Posicion" class="form-label"></label>
+            <input asp-for="Posicion" class="form-control" min="1" />
+            <span asp-validation-for="Posicion" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Guardar resultado</button>
+        <a class="btn btn-outline-secondary"
+           asp-action="Edicion"
+           asp-route-id="@Model.Edicion.Id"
+           asp-route-disciplinaId="@(Model.DisciplinaOriginalId ?? Model.DisciplinaId)">Cancelar</a>
+    </form>
+</section>

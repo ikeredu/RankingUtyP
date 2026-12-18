@@ -1,24 +1,8 @@
-﻿@model List<ResultadoEncuentroViewModel>
+﻿@{
+    ViewData["Title"] = "Resultados";
+}
 
-<table class="table table-striped">
-    <thead>
-        <tr>
-            <th>Universidad</th>
-            <th>Disciplina</th>
-            <th>Edición</th>
-            <th>Posición</th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach(var res in Model)
-        {
-            <tr>
-                <td>@res.Universidad</td>
-                <td>@res.Disciplina</td>
-                <td>@res.Edicion</td>
-                <td>@res.Posicion</td>
-            </tr>
-        }
-    </tbody>
-</table>
-
+<section lang="es">
+    <h1>Resultados</h1>
+    <p class="text-body-secondary">Seleccione una edición en el panel lateral para consultar sus disciplinas.</p>
+</section>

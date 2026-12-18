@@ -125,7 +125,6 @@ C:\Users\ikeredu\AppData\Local\Temp\tmpngblaa.tmp.ranking-build\RankingUTyP.runt
 C:\Users\ikeredu\AppData\Local\Temp\tmpngblaa.tmp.ranking-build\RankingUTyP.runtimeconfig.dev.json
 C:\Users\ikeredu\AppData\Local\Temp\tmpngblaa.tmp.ranking-build\RankingUTyP.dll
 C:\Users\ikeredu\AppData\Local\Temp\tmpngblaa.tmp.ranking-build\RankingUTyP.pdb
-D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\compressed\3bt2hcsk4d-{0}-8rvdx8etd4-8rvdx8etd4.gz
 D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\compressed\rdi3i69dpk-{0}-uthvvfup46-uthvvfup46.gz
 D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\compressed\lh762vnxz9-{0}-uthvvfup46-uthvvfup46.gz
 C:\Users\ikeredu\AppData\Local\Temp\tmpr0mezt.tmp.ranking-test\appsettings.Development.json
@@ -158,4 +157,202 @@ C:\Users\ikeredu\AppData\Local\Temp\tmpbrbfuh.tmp.ranking-test\RankingUTyP.runti
 C:\Users\ikeredu\AppData\Local\Temp\tmpbrbfuh.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
 C:\Users\ikeredu\AppData\Local\Temp\tmpbrbfuh.tmp.ranking-test\RankingUTyP.dll
 C:\Users\ikeredu\AppData\Local\Temp\tmpbrbfuh.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmph4eb5s.tmp.ranking-test\RankingUTyP.pdb
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\RankingUTyP.sourcelink.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmpx32kkn.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmp2fg1eu.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmpp3xwiu.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmptleqzq.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmpihn2zf.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmp14dgus.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmpwbdyqa.tmp.ranking-test\RankingUTyP.pdb
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\appsettings.Development.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\appsettings.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.staticwebassets.runtime.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.staticwebassets.endpoints.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.exe
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.deps.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.runtimeconfig.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.runtimeconfig.dev.json
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.dll
+C:\Users\ikeredu\AppData\Local\Temp\tmpkg3vay.tmp.ranking-test\RankingUTyP.pdb
 D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\BouncyCastle.Cryptography.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Google.Protobuf.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\K4os.Compression.LZ4.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\K4os.Compression.LZ4.Streams.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\K4os.Hash.xxHash.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\MySql.Data.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\MySql.EntityFrameworkCore.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ZstdSharp.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\runtimes\win-x64\native\comerr64.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\runtimes\win-x64\native\gssapi64.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\runtimes\win-x64\native\k5sprt64.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\runtimes\win-x64\native\krb5_64.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\runtimes\win-x64\native\krbcc64.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Windows.Extensions.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\RankingUTyP.csproj.AssemblyReference.cache
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Humanizer.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.CodeDom.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\CRUD Básico\demo\RankingUTyP\RankingUTyP\obj\Debug\net10.0\compressed\3bt2hcsk4d-{0}-uz3gxrgd5h-uz3gxrgd5h.gz
